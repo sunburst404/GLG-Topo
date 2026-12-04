@@ -64,6 +64,6 @@ In this exploratory comparison on the same 88 drawings, each API model receives 
 
 ## Availability and license
 
-This repository contains the method overview, figures, and selected results. The training and inference code and model weights are currently private.
+This repository contains the method overview, figures, and selected results. The training and inference code and model weights will be released soon.
 
 The public showcase materials are licensed under [CC BY-SA 4.0](LICENSE). See [Attribution](ATTRIBUTION.md) for the source drawings, credits, and changes made to the figures.
